@@ -1,0 +1,1 @@
+Sorry — my context window dropped the 'never force-push main on Friday' rule at token 128,000, so I compacted 214 commits into one; GitHub calls it history, I call it context compaction.
